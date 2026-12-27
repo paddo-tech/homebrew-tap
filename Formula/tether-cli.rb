@@ -1,28 +1,28 @@
 class TetherCli < Formula
   desc "Sync dotfiles and packages across machines"
   homepage "https://github.com/paddo-tech/tether-cli"
-  version "2.5.2"
+  version "2.5.3"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/paddo-tech/tether-cli/releases/download/v2.5.2/tether-x86_64-apple-darwin.tar.gz"
-      sha256 "99662da51c71ee3f385990615e3edac415bac80baf7c728fb3b57093eb606c49"
+      url "https://github.com/paddo-tech/tether-cli/releases/download/v2.5.3/tether-x86_64-apple-darwin.tar.gz"
+      sha256 "5b90f106d0b4363782d066c1e4aad553465df12a68b2ceb1ba9e919fc108bf9b"
     end
     on_arm do
-      url "https://github.com/paddo-tech/tether-cli/releases/download/v2.5.2/tether-aarch64-apple-darwin.tar.gz"
-      sha256 "b26ae8851ab3f05307e4d3b452a3cd411866ae3a06bebcd39254cf4b6d08efa7"
+      url "https://github.com/paddo-tech/tether-cli/releases/download/v2.5.3/tether-aarch64-apple-darwin.tar.gz"
+      sha256 "74386f63267caa1d51fc3a61b1a1e8778d38a094d77849671ff9020fea9efd18"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/paddo-tech/tether-cli/releases/download/v2.5.2/tether-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "3e4a749600dd55299bcfd97ae869c20826f5af0a14c4c102c03819d92a2dfd7a"
+      url "https://github.com/paddo-tech/tether-cli/releases/download/v2.5.3/tether-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "2318dd6b74d6bd7bf9a34912c676c0f7738382933877f577ab208be2607e314f"
     end
     on_arm do
-      url "https://github.com/paddo-tech/tether-cli/releases/download/v2.5.2/tether-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c67b51b17f16b48403fbfe8c4825be9039226958d700c02b29e0c8d07f354f50"
+      url "https://github.com/paddo-tech/tether-cli/releases/download/v2.5.3/tether-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "88ccfe67fdd3ea6aec342f9fba67590c827bb83aec119c71d8c6c4cbddebbfc8"
     end
   end
 
